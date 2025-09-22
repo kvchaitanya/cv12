@@ -1,0 +1,6 @@
+outs:
+- md5: 160f556b0179e1e7ceea13e9a0e565e3.dir
+  size: 32050
+  nfiles: 120
+  hash: md5
+  path: mnist_small
